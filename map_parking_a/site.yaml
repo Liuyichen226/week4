@@ -1,0 +1,9 @@
+map_id: map_parking_a
+bounds:
+  xmin: 0.0
+  xmax: 6.0
+  ymin: 0.0
+  ymax: 4.0
+device:
+  x: 4.2
+  y: 2.6

@@ -1,0 +1,6 @@
+frame: map
+points:
+- name: inspect_device_01
+  x: 1.2
+  y: 1.0
+  yaw: 28.072487
